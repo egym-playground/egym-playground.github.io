@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "K5927YQGRR.com.netpulse.testbrandxt",
+          "K5927YQGRR.com.netpulse.thelab"
+        ],
+        "components": [
+          { "/": "/*", "comment": "Any path opens the app" }
+        ]
+      }
+    ]
+  }
+}

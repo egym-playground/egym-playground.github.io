@@ -1,0 +1,12 @@
+{
+  "projectKey": "egym-playground",
+  "linkKey": "testbrandxt-scan",
+  "parameters": {
+    "@type": "openFeatureRoute",
+    "action": "openFeature",
+    "featureId": "microWebAppAdvancedWorkouts",
+    "featurePrefs": {
+      "startingRoute": "/workouts/home"
+    }
+  }
+}
